@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9i果冻制作厂911 - 手工果冻与创意甜品的品牌工坊</title>
+<meta name="description" content="9i果冻制作厂911 是一间专注手工果冻与创意甜品研发的品牌工坊，从果汁配比到凝固工艺，讲述果冻背后的真实制作与风味故事。">
+<meta name="keywords" content="9i果冻制作厂911,手工果冻,果冻制作,创意甜品,果冻工坊">
+<meta name="theme-color" content="#3c2a6d">
+<link rel="canonical" href="https://www.9iguodong911.example.com/">
+<meta property="og:title" content="9i果冻制作厂911 - 手工果冻与创意甜品的品牌工坊">
+<meta property="og:description" content="9i果冻制作厂911 专注手工果冻与创意甜品研发，从果汁配比到凝固工艺，讲述果冻背后的真实制作与风味故事。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#3c2a6d;
+    --brand-2:#7a4fd0;
+    --brand-3:#b98cff;
+    --accent:#ff7a59;
+    --accent-2:#ffb199;
+    --ink:#241b3a;
+    --ink-soft:#4a4160;
+    --line:#e2dcf2;
+    --bg:#f6f4fd;
+    --card:#ffffff;
+    --mint:#2f9e8f;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(60,42,109,.10);
+    --max:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);text-decoration:none;}
+  a:hover,a:focus{color:var(--accent);outline:none;}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+  h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.5px;}
+  h2{font-size:clamp(1.35rem,2.8vw,2rem);}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+  .skip:focus{left:1rem;top:1rem;}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,244,253,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:var(--brand);font-size:1.02rem;letter-spacing:.3px;}
+  .logo .dot{
+    width:32px;height:32px;border-radius:10px;flex:0 0 32px;
+    background:linear-gradient(140deg,var(--brand-2),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:900;
+    box-shadow:0 6px 14px rgba(122,79,208,.35);
+  }
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  nav.main a{
+    display:block;padding:.45rem .78rem;border-radius:999px;
+    color:var(--ink-soft);font-size:.94rem;font-weight:600;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:#eae4fb;color:var(--brand);}
+  .nav-tools{display:flex;align-items:center;gap:.5rem;}
+  .icon-btn{
+    border:1px solid var(--line);background:#fff;color:var(--brand);
+    width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:1rem;
+    display:grid;place-items:center;transition:transform .2s,box-shadow .2s,background .2s;
+  }
+  .icon-btn:hover{transform:translateY(-2px);box-shadow:var(--shadow);background:#f2edfe;}
+  .menu-toggle{display:none;}
+  .search-wrap{position:relative;display:flex;align-items:center;}
+  #searchInput{
+    width:170px;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);
+    background:#fff;font-size:.9rem;color:var(--ink);transition:width .25s,box-shadow .25s;
+  }
+  #searchInput:focus{width:220px;box-shadow:0 0 0 3px rgba(122,79,208,.18);outline:none;}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(circle at 82% 18%,rgba(255,122,89,.28),transparent 46%),
+      radial-gradient(circle at 12% 88%,rgba(47,158,143,.22),transparent 50%),
+      linear-gradient(135deg,#33235f,#5a37a8 55%,#7a4fd0);
+    color:#fff;
+    padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.2rem,5vw,3.6rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+  .hero h1{color:#fff;margin-bottom:.4em;}
+  .hero .lead{font-size:clamp(1rem,1.6vw,1.14rem);color:#e8e0ff;max-width:34em;}
+  .hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none;}
+  .hero-tags li{
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:.3rem .8rem;border-radius:999px;font-size:.83rem;color:#f4efff;
+  }
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;border:none;
+    padding:.72rem 1.4rem;border-radius:999px;font-size:.95rem;font-weight:700;
+    transition:transform .2s,box-shadow .2s,background .2s,color .2s;text-align:center;
+  }
+  .btn-primary{background:var(--accent);color:#3a1120;box-shadow:0 10px 24px rgba(255,122,89,.36);}
+  .btn-primary:hover{background:#ff8f70;transform:translateY(-2px);color:#3a1120;}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45);}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+  .hero-art{position:relative;}
+  .hero-art img{
+    border-radius:26px;box-shadow:0 24px 60px rgba(15,6,40,.45);
+    border:5px solid rgba(255,255,255,.18);
+  }
+  .hero-badge{
+    position:absolute;left:-10px;bottom:-16px;background:#fff;color:var(--brand);
+    border-radius:16px;padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.84rem;font-weight:700;
+    line-height:1.35;max-width:200px;
+  }
+  .hero-badge span{display:block;color:var(--accent);font-size:1.25rem;font-weight:900;}
+
+  /* ---------- stats strip ---------- */
+  .stats{background:var(--card);border-bottom:1px solid var(--line);}
+  .stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;}
+  .stat{text-align:center;padding:.3rem .4rem;border-right:1px dashed var(--line);}
+  .stat:last-child{border-right:none;}
+  .stat b{display:block;font-size:clamp(1.25rem,2.6vw,1.7rem);color:var(--brand);letter-spacing:.5px;}
+  .stat span{font-size:.85rem;color:var(--ink-soft);}
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(2.4rem,5.5vw,4rem) 0;}
+  .sec-head{max-width:44em;margin-bottom:2rem;}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:1.6px;
+    color:var(--brand-2);background:#ece6fc;border-radius:999px;padding:.25rem .8rem;margin-bottom:.8rem;
+    text-transform:uppercase;
+  }
+  .sec-head p{color:var(--ink-soft);}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;align-items:start;}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;box-shadow:0 2px 0 rgba(60,42,109,.02);
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cdc0ef;}
+  .card h3{margin-top:0;color:var(--brand);}
+  .card p:last-child{margin-bottom:0;}
+  .card .num{
+    display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;
+    background:#f0eafd;color:var(--brand-2);font-weight:900;font-size:.92rem;margin-bottom:.7rem;
+  }
+
+  /* process */
+  .process-list{list-style:none;margin:0;padding:0;counter-reset:step;}
+  .process-list li{
+    position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.3rem 1.2rem 4rem;margin-bottom:.9rem;counter-increment:step;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .process-list li:hover{border-color:#c9b9f0;box-shadow:var(--shadow);}
+  .process-list li::before{
+    content:"0" counter(step);position:absolute;left:1.2rem;top:1.15rem;
+    font-weight:900;color:var(--accent);font-size:1.1rem;letter-spacing:.5px;
+  }
+  .process-list strong{color:var(--brand);}
+
+  /* filtering gallery */
+  .filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+  .chip{
+    border:1px solid #d6ccf0;background:#fff;color:var(--ink-soft);
+    padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:600;
+    transition:all .2s;
+  }
+  .chip:hover{border-color:var(--brand-3);color:var(--brand);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(60,42,109,.28);}
+  .chip:focus-visible{outline:3px solid rgba(122,79,208,.4);outline-offset:2px;}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .flavor{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+  }
+  .flavor:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .flavor figure{margin:0;overflow:hidden;aspect-ratio:4/3;background:#e9e3fa;}
+  .flavor figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+  .flavor:hover figure img{transform:scale(1.05);}
+  .flavor .body{padding:1.05rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column;}
+  .flavor .tag{font-size:.76rem;color:var(--mint);font-weight:800;letter-spacing:.6px;margin-bottom:.3rem;}
+  .flavor h3{margin:0 0 .4rem;font-size:1.1rem;color:var(--brand);}
+  .flavor p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1em;}
+  .flavor .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;}
+  .like{
+    display:inline-flex;align-items:center;gap:.35rem;border:1px solid #ecd9d3;background:#fff5f2;
+    color:#b3452a;border-radius:999px;padding:.32rem .7rem;font-size:.82rem;font-weight:700;cursor:pointer;
+    transition:all .2s;
+  }
+  .like:hover{background:#ffe7df;}
+  .like.liked{background:var(--accent);border-color:var(--accent);color:#3a1120;}
+  .fav{
+    border:1px solid var(--line);background:#fff;border-radius:999px;width:34px;height:34px;
+    display:grid;place-items:center;cursor:pointer;font-size:.95rem;color:#9c93b5;transition:all .2s;
+  }
+  .fav.on{color:#fff;background:var(--brand);border-color:var(--brand);}
+  .hidden{display:none !important;}
+  .empty-msg{
+    display:none;text-align:center;padding:2rem 1rem;color:var(--ink-soft);
+    background:#fff;border:1px dashed #cdc0ef;border-radius:var(--radius);
+  }
+
+  /* story / split */
+  .split-img{border-radius:var(--radius);box-shadow:var(--shadow);}
+  .story p{color:var(--ink-soft);}
+  .quote{
+    border-left:4px solid var(--accent);background:#fff5f2;border-radius:0 14px 14px 0;
+    padding:.9rem 1.1rem;color:#6b3a2c;font-size:.95rem;margin:1.2rem 0 0;
+  }
+
+  /* timeline */
+  .timeline{list-style:none;margin:0;padding:0;border-left:2px solid #d8ccf2;padding-left:1.4rem;}
+  .timeline li{position:relative;padding-bottom:1.4rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:-1.86rem;top:.5rem;width:11px;height:11px;border-radius:50%;
+    background:var(--brand-2);box-shadow:0 0 0 4px #ece6fc;
+  }
+  .timeline time{display:block;font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.5px;}
+  .timeline p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+
+  /* faq */
+  .faq details{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:1rem 1.2rem;margin-bottom:.8rem;transition:border-color .2s,box-shadow .2s;
+  }
+  .faq details:hover{border-color:#c9b9f0;}
+  .faq details[open]{box-shadow:var(--shadow);border-color:#c9b9f0;}
+  .faq summary{cursor:pointer;font-weight:700;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"＋";color:var(--brand-2);font-weight:900;transition:transform .2s;}
+  .faq details[open] summary::after{content:"−";}
+  .faq p{margin:.8rem 0 0;color:var(--ink-soft);font-size:.93rem;}
+
+  /* newsletter / cta band */
+  .band{
+    background:linear-gradient(120deg,#3c2a6d,#6a41c0 60%,#8c5be0);
+    color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+    display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+    box-shadow:0 22px 50px rgba(60,42,109,.28);
+  }
+  .band h2{color:#fff;}
+  .band p{color:#e5dbff;margin-bottom:0;}
+  .form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+  .form-row input{
+    flex:1;min-width:180px;padding:.75rem 1rem;border-radius:999px;border:none;font-size:.95rem;
+    background:#fff;color:var(--ink);
+  }
+  .form-row input:focus{outline:3px solid rgba(255,177,153,.7);}
+  .form-msg{font-size:.86rem;color:#ffe3d8;margin-top:.6rem;min-height:1.2em;}
+
+  /* footer */
+  footer.site{
+    background:#241b3a;color:#c9c1e0;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:1rem;
+  }
+  footer.site a{color:#d8cff5;}
+  footer.site a:hover{color:#ffb199;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  .foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+  .foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+  .foot-grid li{margin-bottom:.42rem;}
+  .foot-brand p{font-size:.9rem;color:#a89fca;max-width:26em;}
+  .foot-bottom{
+    border-top:1px solid #382c58;margin-top:2rem;padding-top:1.1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8f86b3;
+  }
+
+  /* toast & modal */
+  #toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+    background:#241b3a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+    box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:20px;bottom:22px;z-index:70;border:none;cursor:pointer;
+    width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;font-size:1.1rem;
+    box-shadow:0 12px 26px rgba(60,42,109,.4);opacity:0;pointer-events:none;transition:all .3s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-2);}
+
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(24,16,44,.62);z-index:90;
+    display:none;place-items:center;padding:1.2rem;
+  }
+  .modal-mask.open{display:grid;}
+  .modal{
+    background:#fff;border-radius:20px;max-width:440px;width:100%;padding:1.6rem;position:relative;
+    box-shadow:0 30px 70px rgba(0,0,0,.35);animation:pop .25s ease-out;
+  }
+  @keyframes pop{from{transform:scale(.94);opacity:.4;}to{transform:scale(1);opacity:1;}}
+  .modal h3{color:var(--brand);margin-bottom:.6rem;}
+  .modal p{color:var(--ink-soft);font-size:.93rem;}
+  .modal .close{
+    position:absolute;right:.7rem;top:.6rem;border:none;background:#f1ecfd;color:var(--brand);
+    width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;
+  }
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-art{max-width:520px;}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .gallery{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .stats .wrap{grid-template-columns:repeat(2,1fr);}
+    .stat:nth-child(2){border-right:none;}
+    .band{grid-template-columns:1fr;}
+    .grid-2{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .menu-toggle{display:grid;}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      display:none;padding:.6rem .8rem 1rem;margin:0;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.15rem;}
+    nav.main a{padding:.7rem .9rem;border-radius:10px;}
+    .nav-bar{position:relative;flex-wrap:nowrap;}
+    #searchInput{width:120px;}
+    #searchInput:focus{width:150px;}
+    .search-wrap{display:none;}
+    .grid-3,.gallery{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .stats .wrap{grid-template-columns:repeat(2,1fr);}
+    .stat{border-right:none;}
+    .hero-badge{left:8px;bottom:-10px;}
+    section{padding:2.2rem 0;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="9i果冻制作厂911 首页">
+      <span class="dot" aria-hidden="true">9i</span>
+      <span>9i果冻制作厂<span style="color:var(--accent)">911</span></span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">工坊简介</a></li>
+        <li><a href="#craft">制作工艺</a></li>
+        <li><a href="#flavors">风味系列</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#news">工坊动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-wrap">
+        <label for="searchInput" class="skip">搜索风味</label>
+        <input id="searchInput" type="search" placeholder="搜索风味 / 关键词" autocomplete="off">
+      </div>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#ffe3d8;">手工果冻 · 创意甜品</span>
+        <h1 id="heroTitle">9i果冻制作厂911</h1>
+        <p class="lead">一间把果汁、凝固与时间当作配料的手工果冻工坊。9i果冻制作厂911 从水果筛选、糖酸平衡到低温定型，逐批记录每一份果冻的配方与口感，让清甜与弹性都落在恰好的位置上。</p>
+        <ul class="hero-tags">
+          <li>每日小批量制作</li>
+          <li>真实果汁配比</li>
+          <li>低糖风味研发</li>
+          <li>可追溯原料批次</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#flavors">浏览风味系列</a>
+          <a class="btn btn-ghost" href="#craft">了解制作工艺</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=80" alt="9i果冻制作厂911 果冻制作台上摆放的透明果冻与新鲜水果" width="900" height="675" loading="eager">
+        <div class="hero-badge"><span>36h</span>从果汁调配到成品定型的平均熟成周期</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="工坊数据概览">
+    <div class="wrap">
+      <div class="stat"><b>18</b><span>在产风味配方</span></div>
+      <div class="stat"><b>911</b><span>工坊批次编号体系</span></div>
+      <div class="stat"><b>96%</b><span>果冻回弹好评率</span></div>
+      <div class="stat"><b>7 年</b><span>果冻制作经验积累</span></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">工坊简介</span>
+        <h2 id="aboutTitle">把果冻做成可以被记住的味道</h2>
+        <p>9i果冻制作厂911 不是流水线式的甜品车间，而是一间以“可复现的好口感”为目标的手作工坊。我们把每一款果冻拆成四个变量：果汁浓度、糖酸比例、胶体配比、定型温度，再逐项记录、逐批评测，最终沉淀成工坊自己的风味档案。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num" aria-hidden="true">01</div>
+          <h3>原料先行</h3>
+          <p>果冻的清甜来自水果本身。工坊优先选择当季鲜果与冷冻原浆两条供应线，按糖度与酸度分级使用，避免用香精去补齐风味缺口，让果冻入口时有明确的果肉指向。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">02</div>
+          <h3>口感分级</h3>
+          <p>同样是果冻，有人偏爱轻弹、有人偏爱脆爽。9i果冻制作厂911 把口感拆成软弹、脆弹、绵密三档，在同一风味下提供不同胶体配比版本，让选择有依据而不是靠运气。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">03</div>
+          <h3>批次可查</h3>
+          <p>每批果冻带独立批次号，记录原料入厂时间、调配时间、定型时长与抽检结果。编号体系以 911 为前缀延伸，方便线下品鉴会与线上渠道使用同一套语言沟通。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" aria-labelledby="craftTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">制作工艺</span>
+        <h2 id="craftTitle">分五步的果冻制作流程</h2>
+        <p>手工果冻的复杂度不在设备，而在每一步的“停手时机”。9i果冻制作厂911 的制作用五道工序控制口感稳定性，任何一步温度或时间偏离，都会被记录进当日批次备注。</p>
+      </div>
+      <ol class="process-list">
+        <li><strong>果汁预处理。</strong>鲜果清洗去杂后低温压榨，按需过滤粗细；部分风味保留微小果绒，让果冻在切面出现自然纹理，也让香气释放更持久。</li>
+        <li><strong>糖酸平衡。</strong>以折射糖度与滴定酸度为基准，分次加入糖体，试味确认甜感落点。低糖版本通过提高果汁占比补足风味，而不是简单减糖。</li>
+        <li><strong>胶体复配。</strong>卡拉胶、魔芋粉与果胶按口感档位组合，先在低温下充分分散，再升温溶解，避免结块影响透明度与切面平整度。</li>
+        <li><strong>定型与静置。</strong>注入模具后在恒温环境中静置定型，控制降温速度以调节弹性。定型结束后继续冷藏稳定，让果冻内部水分分布更均匀。</li>
+        <li><strong>抽检与留样。</strong>按批次抽检回弹高度、切面气泡与风味强度，合格后贴批次号。每批留样冷藏 72 小时，用于回溯口感波动的原因。</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FLAVORS -->
+  <section id="flavors" aria-labelledby="flavorsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">风味系列</span>
+        <h2 id="flavorsTitle">可筛选的果冻风味名录</h2>
+        <p>下面的风味卡片可以用标签筛选，也可以在上方搜索框输入关键词即时过滤。每款风味都对应一个已定型的工坊配方，点赞与收藏会即时改变按钮状态，方便你在品鉴会前先做一轮心愿清单。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按风味类型筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="fruit" aria-pressed="false">鲜果系</button>
+        <button class="chip" data-filter="tea" aria-pressed="false">茶香系</button>
+        <button class="chip" data-filter="fizz" aria-pressed="false">微气泡</button>
+        <button class="chip" data-filter="flower" aria-pressed="false">花香系</button>
+      </div>
+
+      <div class="gallery" id="flavorGallery">
+        <article class="flavor" data-cat="fruit" data-keywords="白桃 鲜果 软弹">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=640&q=80" alt="白桃果冻切面，夹层中可见果肉颗粒" width="640" height="480" loading="lazy">
+          </figure>
+          <div class="body">
+            <span class="tag">鲜果系 · 软弹</span>
+            <h3>白桃果肉果冻</h3>
+            <p>以白桃原浆为主体，保留细碎果肉，入口先甜后回甘，适合搭配清淡茶饮。</p>
+            <div class="meta">
+              <button class="like" data-count="128" aria-pressed="false">♥ <span>128</span></button>
+              <button class="fav" aria-label="收藏白桃果肉果冻" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flavor" data-cat="tea" data-keywords="茉莉 茶香 脆弹">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1464305795204-6f5bbfc7fb81?auto=format&fit=crop&w=640&q=80" alt="茉莉茶香果冻成品，表面带浅绿茶色与花瓣点缀" width="640" height="480" loading="lazy">
+          </figure>
+          <div class="body">
+            <span class="tag">茶香系 · 脆弹</span>
+            <h3>茉莉冷萃果冻</h3>
+            <p>冷萃茉莉绿茶汤底，胶体偏脆，切开有清脆断口感，尾段留下花香。</p>
+            <div class="meta">
+              <button class="like" data-count="96" aria-pressed="false">♥ <span>96</span></button>
+              <button class="fav" aria-label="收藏茉莉冷萃果冻" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flavor" data-cat="fizz" data-keywords="青提 微气泡 轻弹">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1537640538966-79f369143f8f?auto=format&fit=crop&w=640&q=80" alt="青提微气泡果冻，透明果冻中悬着细密气泡" width="640" height="480" loading="lazy">
+          </figure>
+          <div class="body">
+            <span class="tag">微气泡 · 轻弹</span>
+            <h3>青提气泡果冻</h3>
+            <p>青提果汁与细密气泡结合，入口有轻微沙口感，冰镇后清爽度更高。</p>
+            <div class="meta">
+              <button class="like" data-count="154" aria-pressed="false">♥ <span>154</span></button>
+              <button class="fav" aria-label="收藏青提气泡果冻" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flavor" data-cat="flower" data-keywords="桂花 花香 绵密">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=640&q=80" alt="桂花蜜果冻，浅金色果冻表面点缀干桂花" width="640" height="480" loading="lazy">
+          </figure>
+          <div class="body">
+            <span class="tag">花香系 · 绵密</span>
+            <h3>桂花蜜果冻</h3>
+            <p>桂花蜜与淡奶基底融合，口感绵密偏软，适合作为餐后收尾的甜品。</p>
+            <div class="meta">
+              <button class="like" data-count="73" aria-pressed="false">♥ <span>73</span></button>
+              <button class="fav" aria-label="收藏桂花蜜果冻" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flavor" data-cat="fruit" data-keywords="草莓 鲜果 脆弹">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=640&q=80" alt="草莓果冻，红色果冻中可见草莓果肉块" width="640" height="480" loading="lazy">
+          </figure>
+          <div class="body">
+            <span class="tag">鲜果系 · 脆弹</span>
+            <h3>草莓果粒果冻</h3>
+            <p>选用酸甜比清晰的草莓，果粒切块后分层注入，让每一口都有明确果肉感。</p>
+            <div class="meta">
+              <button class="like" data-count="201" aria-pressed="false">♥ <span>201</span></button>
+              <button class="fav" aria-label="收藏草莓果粒果冻" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="flavor" data-cat="tea" data-keywords="乌龙 茶香 软弹">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=640&q=80" alt="乌龙茶果冻搭配茶汤，呈现琥珀色通透质感" width="640" height="480" loading="lazy">
+          </figure>
+          <div class="body">
+            <span class="tag">茶香系 · 软弹</span>
+            <h3>乌龙焙香果冻</h3>
+            <p>焙火乌龙茶汤浓缩后入模，茶味扎实，甜度克制，适合偏爱成熟风味的食客。</p>
+            <div class="meta">
+              <button class="like" data-count="88" aria-pressed="false">♥ <span>88</span></button>
+              <button class="fav" aria-label="收藏乌龙焙香果冻" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-msg" id="emptyMsg">没有匹配的风味，试试换个关键词或点击“全部”标签。</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="storyTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="storyTitle">从一张手写配方表开始的 9i 工坊</h2>
+      </div>
+      <div class="grid-2">
+        <figure style="margin:0;">
+          <img class="split-img" src="https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?auto=format&fit=crop&w=800&q=80" alt="9i果冻制作厂911 工坊操作台，摆放模具与新鲜水果原料" width="800" height="533" loading="lazy">
+        </figure>
+        <div class="story">
+          <p>9i果冻制作厂911 的起点，是一张记录失败与成功的配方表。早期试做时，同一份果汁在不同室温下定型出完全不同的弹性，这种不稳定反而促成了工坊后来的核心方法：把制作过程拆得足够细，让每次偏差都能被找到原因。</p>
+          <p>工坊坚持小批量制作，单批产量有限，换取的是每一批都能被完整品尝与记录。我们更愿意把时间花在反复调整糖酸比和胶体复配上，而不是用更快的流程换取更大产能。对果冻这种结构简单的甜品来说，这点耐心几乎决定了一切。</p>
+          <p>“911”既是批次前缀，也是工坊对工艺的态度：把复杂问题拆解到可被验证的步骤，再做一遍。如今，9i果冻制作厂911 的风味档案已经积累到十几组稳定配方，覆盖鲜果、茶香、微气泡与花香四条主线。</p>
+          <p class="quote">果冻不复杂，难的是让它每次都恰好是你记得的那个味道。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">工坊动态</span>
+        <h2 id="newsTitle">近期制作记录与品鉴安排</h2>
+        <p>以下为工坊近期公开的制作与品鉴动态，记录风味调整、配方迭代与小规模品鉴活动，方便你了解 9i果冻制作厂911 的最新节奏。</p>
+      </div>
+      <div class="grid-2">
+        <ul class="timeline">
+          <li>
+            <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+            <p>完成冬季限定“桂花蜜果冻”第二轮配方调整，奶油基底稳定度提升，批次 911-24 进入留样观察。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+            <p>青提气泡果冻新增低糖版本，气泡留存时长由 9 分钟提升至 14 分钟，口感测试反馈良好。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-07">2026 年 11 月 7 日</time>
+            <p>工坊举办小规模果冻品鉴会，围绕“弹性与甜度”设置对照盲品，收集到 42 份有效口感记录。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-25">2026 年 10 月 25 日</time>
+            <p>茉莉冷萃果冻完成冷萃时长参数固化，茶汤苦感下降，花香留香时间延长，进入常规生产序列。</p>
+          </li>
+        </ul>
+        <div class="card">
+          <h3>风味研发笔记精选</h3>
+          <p><strong>关于回弹：</strong>果冻的“弹”并不只来自胶体总量，降温速度同样关键。降温过快会让网络结构紧张，入口发硬；慢降温则更接近软弹的理想状态。</p>
+          <p><strong>关于甜感：</strong>同等糖度下，加入少量酸味能让甜感更清晰。工坊在草莓与白桃风味上验证了这一点，减少糖量反而让果香更突出。</p>
+          <p><strong>关于气泡：</strong>微气泡果冻的难点不在打气，而在定型阶段保住气泡。灌注温度与静置时间需要一起调整，否则气泡会提前上浮聚集。</p>
+          <button class="btn btn-primary" id="openAuthor" type="button" style="margin-top:.6rem;">查看研发主理人信息</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于手工果冻的常见问题</h2>
+        <p>点击问题即可展开答案。这里整理了关于 9i果冻制作厂911 制作方式、保存条件与风味选择的常见疑问。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>手工果冻和普通果冻的区别在哪里？</summary>
+          <p>主要差别在原料结构与制作节奏。手工果冻更依赖真实果汁与逐批调整的胶体配比，制作批次小、定型时间长，口感层次和果香相对完整；普通工业化果冻为了稳定与成本，通常使用更统一的配方和更快的成型工艺。</p>
+        </details>
+        <details>
+          <summary>果冻里的果汁是真实果汁吗？</summary>
+          <p>9i果冻制作厂911 在鲜果系与微气泡系列中使用鲜果原浆或冷冻原浆，茶香系使用实际茶汤冷萃。不同风味的果汁占比会在批次记录中标注，避免用统一的模糊表述代替真实配比。</p>
+        </details>
+        <details>
+          <summary>果冻应该怎么保存，能放多久？</summary>
+          <p>建议冷藏保存，温度维持在 2～6℃。未开封的手工果冻在冷藏条件下建议 3 天内食用完毕；开封后应尽快吃完，避免表面水分流失影响弹性与透明度。</p>
+        </details>
+        <details>
+          <summary>微气泡果冻的气泡会消失吗？</summary>
+          <p>会随时间缓慢减少，这是气泡类果冻的正常现象。工坊通过调整灌注温度与定型时长延长气泡留存时间，但仍建议在制作后较短时间内品尝，以获得更清晰的沙口感。</p>
+        </details>
+        <details>
+          <summary>可以参加品鉴会或了解批次信息吗？</summary>
+          <p>可以。工坊会不定期举办小规模品鉴活动，每批产品均带批次号，可对照制作记录了解原料与定型参数。留下邮箱后，我们会把最近的品鉴安排与批次说明发送给你。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND -->
+  <section aria-labelledby="bandTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="bandTitle">订阅 9i 果冻制作厂911 的风味简报</h2>
+          <p>每月一封，包含新风味试做记录、批次说明与品鉴会安排。我们不会频繁打扰，只分享与果冻制作真正相关的内容。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <div class="form-row">
+            <label for="subEmail" class="skip">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="输入你的邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </div>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h3>9i果冻制作厂911</h3>
+        <p>专注手工果冻与创意甜品研发的品牌工坊，以真实果汁配比、分档口感与可追溯批次，记录每一份果冻的制作过程。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">工坊简介</a></li>
+          <li><a href="#craft">制作工艺</a></li>
+          <li><a href="#flavors">风味系列</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#news">工坊动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与关注</h3>
+        <ul>
+          <li>品鉴预约：hello@9iguodong911.example.com</li>
+          <li>批次查询：batch@9iguodong911.example.com</li>
+          <li>工作时间：周二至周六 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 9i果冻制作厂911 版权所有</span>
+      <span>手工果冻 · 创意甜品 · 批次可追溯</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="close" id="closeAuthor" aria-label="关闭">✕</button>
+    <h3 id="authorTitle">研发主理人 · 林小满</h3>
+    <p>9i果冻制作厂911 配方研发负责人，长期专注果冻胶体复配与果香保留工艺。她主导建立了工坊的口感分级体系与批次留样方法，坚持用对照品尝而非主观印象来确认配方是否达标。</p>
+    <p>“果冻的难点是把简单的事情做稳定。我们做的是把每一次成功都变成可以被复制的过程。”</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- filter chips + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.flavor'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var searchOk = q === '' || text.indexOf(q) !== -1;
+      var show = catOk && searchOk;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    emptyMsg.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- like ---------- */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* ---------- favorite ---------- */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★' : '☆';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入心愿清单' : '已从心愿清单移除');
+    });
+  });
+
+  /* ---------- subscribe ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，风味简报将发送至 ' + val;
+    subEmail.value = '';
+    showToast('订阅成功');
+  });
+
+  /* ---------- author modal ---------- */
+  var authorModal = document.getElementById('authorModal');
+  document.getElementById('openAuthor').addEventListener('click', function(){
+    authorModal.classList.add('open');
+    document.getElementById('closeAuthor').focus();
+  });
+  document.getElementById('closeAuthor').addEventListener('click', function(){
+    authorModal.classList.remove('open');
+    document.getElementById('openAuthor').focus();
+  });
+  authorModal.addEventListener('click', function(e){
+    if(e.target === authorModal) authorModal.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && authorModal.classList.contains('open')){
+      authorModal.classList.remove('open');
+    }
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.9iguodong911.example.com/#organization",
+      "name": "9i果冻制作厂911",
+      "url": "https://www.9iguodong911.example.com/",
+      "description": "9i果冻制作厂911 是一间专注手工果冻与创意甜品研发的品牌工坊。",
+      "email": "hello@9iguodong911.example.com",
+      "foundingDate": "2019"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.9iguodong911.example.com/#website",
+      "url": "https://www.9iguodong911.example.com/",
+      "name": "9i果冻制作厂911",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.9iguodong911.example.com/#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "手工果冻和普通果冻的区别在哪里？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "手工果冻更依赖真实果汁与逐批调整的胶体配比，制作批次小、定型时间长，口感层次和果香相对完整。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "果冻里的果汁是真实果汁吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "9i果冻制作厂911 在鲜果系与微气泡系列中使用鲜果原浆或冷冻原浆，茶香系使用实际茶汤冷萃。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "果冻应该怎么保存，能放多久？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议冷藏保存，温度维持在 2～6℃。未开封的手工果冻建议 3 天内食用完毕。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
